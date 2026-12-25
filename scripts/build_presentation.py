@@ -628,9 +628,9 @@ def main() -> None:
     rect(s, 6.45, 5.66, 6.28, 1.14, BLUE_SOFT, BLUE_BORDER, 0.85, radius=True)
     txt(s, 6.70, 5.81, 5.8, 0.26, "Production-Grade Packaging & Reproducibility", size=11.4, bold=True, color=NAVY)
     bullets(s, 6.70, 6.08, 5.8, 0.64, [
-        ("CI + Docker", "GitHub Actions CI (`.github/workflows/ci.yml`) + `Dockerfile` + `docker-compose.yml`"),
-        ("Repo & CLI", "Private: `kishorevk2412/claimshield-ncci-rules-engine` (54 files · 1.05 MB) + CMS CLI"),
-    ], size=9.2, space_after=3)
+        ("CI + Docker + CLI", "`.github/workflows/ci.yml` · `Dockerfile` · `scripts/ingest_real_cms.py`"),
+        ("Repo & Coverage", "`kishorevk2412/claimshield-ncci-rules-engine` (54 files · 1.05 MB) · 97% core"),
+    ], size=9.0, space_after=3)
     note(s, "ClaimShield ships with an interactive 3D Web Studio, 44 passing automated tests at 93% total coverage (97% on engine.py and temporal_store.py), Dockerfile, GitHub Actions CI, and a 1-command CLI for ingesting official CMS NCCI ZIPs.")
 
     # =========================================================================
