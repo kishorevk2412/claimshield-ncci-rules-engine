@@ -1,0 +1,23 @@
+{
+  "reader_threads": 4,
+  "duration_seconds": 2.5,
+  "reloads_performed": 7,
+  "avg_reload_compile_swap_ms": 93.35,
+  "total_claims_processed": 187556,
+  "total_lines_processed": 375112,
+  "dropped_claims": 0,
+  "exceptions": 0,
+  "temporal_mismatches": 0,
+  "downtime_ms": 0.0,
+  "max_claim_latency_ms": 202.585,
+  "generations_observed": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "passed": true
+}

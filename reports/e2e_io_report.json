@@ -1,0 +1,8 @@
+{
+  "csv_lines_processed": 100000,
+  "edits_written_jsonl": 6700,
+  "elapsed_seconds": 0.592,
+  "lines_per_second": 168937.3,
+  "projected_1m_with_full_disk_io_s": 5.92,
+  "passed_60s_sla_even_with_disk_io": true
+}

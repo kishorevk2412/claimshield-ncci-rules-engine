@@ -1,0 +1,17 @@
+{
+  "ptp_rules_loaded": 200000,
+  "mue_rules_loaded": 20000,
+  "total_rules_single_quarter": 220000,
+  "compile_and_swap_ms": 3569.783,
+  "snapshot_memory_mb": 44.7,
+  "peak_build_memory_mb": 61.0,
+  "lines_processed": 1000000,
+  "elapsed_seconds": 0.1223,
+  "lines_per_second": 8175685.7,
+  "speedup_vs_60s_sla": 490.54,
+  "passed_60s_sla": true,
+  "ptp_edits_fired": 2727,
+  "mue_edits_fired": 1650,
+  "ptp_bypassed": 618,
+  "baseline_1m_s": 0.4054
+}

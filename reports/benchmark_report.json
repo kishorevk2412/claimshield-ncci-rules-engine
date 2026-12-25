@@ -1,0 +1,66 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "python_version": "3.12.10"
+  },
+  "target_lines": 1000000,
+  "sla_seconds": 60.0,
+  "passed_sla": true,
+  "speedup_vs_sla": 148.0,
+  "quarters_loaded": [
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1"
+  ],
+  "total_rules_across_quarters": 30276,
+  "headline": {
+    "lines": 1000000,
+    "claims": 350279,
+    "elapsed_seconds": 0.4054,
+    "lines_per_second": 2466843.8,
+    "ptp_edits_fired": 35037,
+    "mue_edits_fired": 32292,
+    "ptp_bypassed": 4542
+  },
+  "scaling_curve": [
+    {
+      "lines": 10000,
+      "claims": 3483,
+      "elapsed_seconds": 0.0043,
+      "lines_per_second": 2321208.9,
+      "ptp_edits_fired": 340,
+      "mue_edits_fired": 319,
+      "ptp_bypassed": 38
+    },
+    {
+      "lines": 100000,
+      "claims": 35124,
+      "elapsed_seconds": 0.0397,
+      "lines_per_second": 2518060.8,
+      "ptp_edits_fired": 3361,
+      "mue_edits_fired": 3165,
+      "ptp_bypassed": 427
+    },
+    {
+      "lines": 499999,
+      "claims": 175067,
+      "elapsed_seconds": 0.2022,
+      "lines_per_second": 2472318.6,
+      "ptp_edits_fired": 17447,
+      "mue_edits_fired": 16067,
+      "ptp_bypassed": 2213
+    },
+    {
+      "lines": 1000000,
+      "claims": 350279,
+      "elapsed_seconds": 0.4054,
+      "lines_per_second": 2466843.8,
+      "ptp_edits_fired": 35037,
+      "mue_edits_fired": 32292,
+      "ptp_bypassed": 4542
+    }
+  ]
+}

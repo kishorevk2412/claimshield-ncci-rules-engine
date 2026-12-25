@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexaliens-ncci-rules-engine"
+version = "1.0.0"
+description = "High-Throughput Time-Aware CMS NCCI PTP & MUE Rules Engine with Zero-Downtime Hot Reload and Smart Rule Editor"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.7.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "python-pptx>=1.0.0",
+    "pillow>=10.0.0",
+    "httpx>=0.27.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
